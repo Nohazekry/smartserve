@@ -1,0 +1,14 @@
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import "./index.css";
+
+createRoot(document.getElementById("root")!).render(<App />);
+
+// ─── PWA: Register service worker (production builds only) ─────────────────
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      /* swallow – offline is a progressive enhancement */
+    });
+  });
+}

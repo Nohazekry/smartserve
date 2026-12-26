@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "For cinematic PowerPoint-style slide transitions and floating animations"
+  "react-hook-form": "For robust form state management in the signup slide"
+  "@hookform/resolvers": "For Zod schema validation with react-hook-form"
+  "zod": "For defining client-side form validation schemas"
+  "lucide-react": "For beautiful UI icons"
+  "clsx": "For merging tailwind classes dynamically"
+  "tailwind-merge": "For conflict-free tailwind class merging"
+
+images:
+  - path: "artifacts/smartserve/public/images/hero-bg.png"
+    description: "Cinematic high-tech abstract dark slate grey background with floating glowing antique gold tech grid nodes and subtle deep olive green ambient light, depth of field, 8k resolution, premium luxury tech agency feel"
+    aspect_ratio: "16:9"
+  - path: "artifacts/smartserve/public/images/hero-sphere.png"
+    description: "Abstract floating antique gold smart sphere, highly detailed 3D render, glowing aura, dark tech aesthetic, isolated on transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - The app uses smooth vertical scroll snapping to simulate presentation slides.
+  - Orval generated React Query hooks from @workspace/api-client-react are assumed to exist based on the monorepo structure.
+  - Authentication state is managed locally in memory/localStorage after successful API mutation.
